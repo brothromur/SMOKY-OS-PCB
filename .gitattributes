@@ -1,2 +1,14 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Altium Designer binary files (prevent LF/CRLF corruption)
+*.SchDoc binary
+*.PcbDoc binary
+*.SchLib binary
+*.PcbLib binary
+*.PrjPcb binary
+*.OutJob binary
+*.Harness binary
+*.IntLib binary
+*.CMPcb binary
+*.CmpLib binary
