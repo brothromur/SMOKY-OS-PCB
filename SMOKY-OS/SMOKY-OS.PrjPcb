@@ -169,7 +169,7 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document8]
-DocumentPath=C:\Users\minoo\OneDrive\Desktop\TPS7A0218PDBVR.SchLib
+DocumentPath=Libraries\TPS7A0218PDBVR.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
